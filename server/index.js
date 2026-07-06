@@ -36,6 +36,7 @@ let nextId = 1;
 
 // ─── Status Machine ───────────────────────────────────────────────────────────
 
+// Status machine: each key maps to its only valid next state
 const VALID_TRANSITIONS = {
   new:       'preparing',
   preparing: 'ready',
